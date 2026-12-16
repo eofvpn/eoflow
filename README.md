@@ -14,10 +14,10 @@
 
 | Платформа | Устройства | Версия | Файл |
 |---|---|---|---|
-| Android | Любые смартфоны, планшеты и Android TV, Android 8.0+ | 6.2.1 (сборка 6067) | [EOFLOW-6.2.1-android-universal.apk](https://github.com/eofvpn/eoflow/releases/download/android-v6.2.1/EOFLOW-6.2.1-android-universal.apk) |
-| Android | 64-битный процессор ARM (ARM64): большинство современных смартфонов, планшетов и телевизоров | 6.2.1 (сборка 6067) | [EOFLOW-6.2.1-android-arm64-v8a.apk](https://github.com/eofvpn/eoflow/releases/download/android-v6.2.1/EOFLOW-6.2.1-android-arm64-v8a.apk) |
-| Android | 32-битный процессор ARM (ARMv7): старые и бюджетные смартфоны и TV-приставки | 6.2.1 (сборка 6067) | [EOFLOW-6.2.1-android-armeabi-v7a.apk](https://github.com/eofvpn/eoflow/releases/download/android-v6.2.1/EOFLOW-6.2.1-android-armeabi-v7a.apk) |
-| Android | Процессор x86_64 (Intel/AMD): Chromebook, эмуляторы, некоторые планшеты и приставки | 6.2.1 (сборка 6067) | [EOFLOW-6.2.1-android-x86_64.apk](https://github.com/eofvpn/eoflow/releases/download/android-v6.2.1/EOFLOW-6.2.1-android-x86_64.apk) |
+| Android | Любые смартфоны, планшеты и Android TV, Android 8.0+ | 6.2.2 (сборка 6068) | [EOFLOW-6.2.1-android-universal.apk](https://github.com/eofvpn/eoflow/releases/download/android-v6.2.2/EOFLOW-6.2.2-android-universal.apk) |
+| Android | 64-битный процессор ARM (ARM64): большинство современных смартфонов, планшетов и телевизоров | 6.2.2 (сборка 6068) | [EOFLOW-6.2.1-android-arm64-v8a.apk](https://github.com/eofvpn/eoflow/releases/download/android-v6.2.2/EOFLOW-6.2.2-android-arm64-v8a.apk) |
+| Android | 32-битный процессор ARM (ARMv7): старые и бюджетные смартфоны и TV-приставки | 6.2.2 (сборка 6068) | [EOFLOW-6.2.1-android-armeabi-v7a.apk](https://github.com/eofvpn/eoflow/releases/download/android-v6.2.2/EOFLOW-6.2.2-android-armeabi-v7a.apk) |
+| Android | Процессор x86_64 (Intel/AMD): Chromebook, эмуляторы, некоторые планшеты и приставки | 6.2.2 (сборка 6068) | [EOFLOW-6.2.1-android-x86_64.apk](https://github.com/eofvpn/eoflow/releases/download/android-v6.2.2/EOFLOW-6.2.2-android-x86_64.apk) |
 | Windows | Компьютеры и ноутбуки | 6.1.15 | [EOFLOW-6.1.15-windows-setup.exe](https://github.com/eofvpn/eoflow/releases/download/windows-v6.1.15/EOFLOW-6.1.15-windows-setup.exe) |
 | Linux | Ubuntu 24.04+ и Debian 13+, процессоры Intel/AMD (x86_64) | 6.1.15 (сборка 6042) | [EOFLOW-6.1.15-linux-amd64.deb](https://github.com/eofvpn/eoflow/releases/download/linux-v6.1.15/EOFLOW-6.1.15-linux-amd64.deb) |
 | Linux | Ubuntu 24.04+ и Debian 13+, процессоры ARM64 | 6.1.15 (сборка 6042) | [EOFLOW-6.1.15-linux-arm64.deb](https://github.com/eofvpn/eoflow/releases/download/linux-v6.1.15/EOFLOW-6.1.15-linux-arm64.deb) |
@@ -89,10 +89,10 @@ SHA-256: 07:E5:C2:FA:BF:18:CA:FE:71:ED:6A:A5:A9:59:1C:57:BD:57:C0:A7:0E:40:42:86
 
 | Файл | SHA-256 |
 |---|---|
-| EOFLOW-6.2.1-android-universal.apk | `5decfdfcea435042d8ff2268a53d385e5bc73202b418a12036778756e4bf1a11` |
-| EOFLOW-6.2.1-android-arm64-v8a.apk | `b374da774e7ac2df1a8e5a0e30b7d68d6a8152656bcf07746c74073fe9f621e7` |
-| EOFLOW-6.2.1-android-armeabi-v7a.apk | `dd5aa9a6c25ab9b86088944966ed1263c056ce858b8f5adaf2ef5124fe857138` |
-| EOFLOW-6.2.1-android-x86_64.apk | `5267dc02a12ea496de2f5bb1df04f1c1b9955e8aeac730aee39f6249bd4fb8ec` |
+| EOFLOW-6.2.2-android-universal.apk | `3cd3a4b2f8150cf170b00281e11351145a3b76137eff91ab7260075f525d3e8d` |
+| EOFLOW-6.2.2-android-arm64-v8a.apk | `8358eb09b121391ea0761d65d648f2392916a466e98af1b13fb9b4bc1856264c` |
+| EOFLOW-6.2.2-android-armeabi-v7a.apk | `8010cf287ed20f44c6d18d62ffff702af84eefa6ee3f972a1470f21cddc2e0a0` |
+| EOFLOW-6.2.2-android-x86_64.apk | `7d08d597b2251c43de1557818ec976acf6ec867214ce02af50e58468ae86ba02` |
 | EOFLOW-6.1.15-windows-setup.exe | `98b08ebe338b0be53dc170531bc79c416dd957f6b9586e2dd772468d62c0b447` |
 | EOFLOW-6.1.15-linux-amd64.deb | `a8c84e1a03f49c2cd0d0983bc549d9b034ed6bb7626ebe5a11ae346c381a7c5b` |
 | EOFLOW-6.1.15-linux-arm64.deb | `a044384205faa4a155be4b64fb60d34aef0b71ad3566831edc8dbd1e346adb53` |
