@@ -19,8 +19,8 @@
 | Android | 32-битный процессор ARM (ARMv7): старые и бюджетные смартфоны и TV-приставки | 6.2.2 (сборка 6068) | [EOFLOW-6.2.2-android-armeabi-v7a.apk](https://github.com/eofvpn/eoflow/releases/download/android-v6.2.2/EOFLOW-6.2.2-android-armeabi-v7a.apk) |
 | Android | Процессор x86_64 (Intel/AMD): Chromebook, эмуляторы, некоторые планшеты и приставки | 6.2.2 (сборка 6068) | [EOFLOW-6.2.2-android-x86_64.apk](https://github.com/eofvpn/eoflow/releases/download/android-v6.2.2/EOFLOW-6.2.2-android-x86_64.apk) |
 | Windows | Компьютеры и ноутбуки | 6.2.2 (сборка 6068) | [EOFLOW-6.2.2-windows-setup.exe](https://github.com/eofvpn/eoflow/releases/download/windows-v6.2.2/EOFLOW-6.2.2-windows-setup.exe) |
-| Linux | Ubuntu 24.04+ и Debian 13+, процессоры Intel/AMD (x86_64) | 6.1.15 (сборка 6042) | [EOFLOW-6.1.15-linux-amd64.deb](https://github.com/eofvpn/eoflow/releases/download/linux-v6.1.15/EOFLOW-6.1.15-linux-amd64.deb) |
-| Linux | Ubuntu 24.04+ и Debian 13+, процессоры ARM64 | 6.1.15 (сборка 6042) | [EOFLOW-6.1.15-linux-arm64.deb](https://github.com/eofvpn/eoflow/releases/download/linux-v6.1.15/EOFLOW-6.1.15-linux-arm64.deb) |
+| Linux | Ubuntu 24.04+ и Debian 13+, процессоры Intel/AMD (x86_64) | 6.2.2 (сборка 6068) | [EOFLOW-6.2.2-linux-amd64.deb](https://github.com/eofvpn/eoflow/releases/download/linux-v6.2.2/EOFLOW-6.2.2-linux-amd64.deb) |
+| Linux | Ubuntu 24.04+ и Debian 13+, процессоры ARM64 | 6.2.2 (сборка 6068) | [EOFLOW-6.2.2-linux-arm64.deb](https://github.com/eofvpn/eoflow/releases/download/linux-v6.2.2/EOFLOW-6.2.2-linux-arm64.deb) |
 
 Предыдущие версии доступны в разделе [Releases](https://github.com/eofvpn/eoflow/releases).
 
@@ -94,8 +94,8 @@ SHA-256: 07:E5:C2:FA:BF:18:CA:FE:71:ED:6A:A5:A9:59:1C:57:BD:57:C0:A7:0E:40:42:86
 | EOFLOW-6.2.2-android-armeabi-v7a.apk | `8010cf287ed20f44c6d18d62ffff702af84eefa6ee3f972a1470f21cddc2e0a0` |
 | EOFLOW-6.2.2-android-x86_64.apk | `7d08d597b2251c43de1557818ec976acf6ec867214ce02af50e58468ae86ba02` |
 | EOFLOW-6.2.2-windows-setup.exe | `3cac8a6e3bc310fbb95918b14d3f2591ca5364aa433dc4372f8df2aad2548c09` |
-| EOFLOW-6.1.15-linux-amd64.deb | `a8c84e1a03f49c2cd0d0983bc549d9b034ed6bb7626ebe5a11ae346c381a7c5b` |
-| EOFLOW-6.1.15-linux-arm64.deb | `a044384205faa4a155be4b64fb60d34aef0b71ad3566831edc8dbd1e346adb53` |
+| EOFLOW-6.2.2-linux-amd64.deb | `43e95316545250305847af219d2fd1f78c44eb2a8750b9ffad13daed99568363` |
+| EOFLOW-6.2.2-linux-arm64.deb | `363952f8e776d475f8fa774847cf0ccf72fec73e8a9935d871f487d7504fc19d` |
 
 Проверить сумму скачанного файла:
 
